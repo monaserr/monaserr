@@ -146,11 +146,11 @@
 
 ## Reference-inspired practice projects
 
-Practice / redesign-study projects with fictional brands — not client work. Each project credits the reference that inspired it.
+Practice / redesign-study projects with fictional brands — not client work. Each project credits the reference that inspired it. Built with React, Vite and Tailwind CSS, real photos, animation and fully responsive layouts.
 
 ### [POPFIZZ® — playful-studio-landing](https://github.com/monaserr/playful-studio-landing)
 
-Playful creative-studio landing page with marquee, filters and springy CSS/JS animation. Inspired by Blabb Studio.
+Playful creative-studio landing page with marquee, filters and springy animation. Inspired by Blabb Studio.
 
 <a href="https://github.com/monaserr/playful-studio-landing"><img src="https://raw.githubusercontent.com/monaserr/playful-studio-landing/main/mockup.png" width="600" alt="POPFIZZ playful studio landing mockup" /></a>
 
@@ -174,7 +174,7 @@ Motion & typography studio showcase. Inspired by Rove Beyond.
 
 ### [Atelier Nour — architecture-studio-website](https://github.com/monaserr/architecture-studio-website)
 
-Architecture studio website with SVG artwork, filter and lightbox. Inspired by BBF.
+Architecture studio website with real photography, filter and lightbox. Inspired by BBF.
 
 <a href="https://github.com/monaserr/architecture-studio-website"><img src="https://raw.githubusercontent.com/monaserr/architecture-studio-website/main/mockup.png" width="600" alt="Atelier Nour architecture studio mockup" /></a>
 
@@ -183,3 +183,17 @@ Architecture studio website with SVG artwork, filter and lightbox. Inspired by B
 AI SaaS launch/waitlist page with phone hero and pricing toggle. Inspired by Autopilot launch.
 
 <a href="https://github.com/monaserr/ai-saas-launch-page"><img src="https://raw.githubusercontent.com/monaserr/ai-saas-launch-page/main/mockup.png" width="600" alt="Vela AI SaaS launch mockup" /></a>
+
+## Built from my Figma designs
+
+### [CampusUp — campusup-podcast](https://github.com/monaserr/campusup-podcast)
+
+University podcast platform built from my Figma design: explore, episode player, search, member submissions and admin. React, Vite, Tailwind CSS, React Router and Framer Motion.
+
+<a href="https://github.com/monaserr/campusup-podcast"><img src="https://raw.githubusercontent.com/monaserr/campusup-podcast/main/mockup.png" width="600" alt="CampusUp podcast mockup" /></a>
+
+### [SEV7EN Studio — sev7en-studio](https://github.com/monaserr/sev7en-studio)
+
+Tonal e-commerce brand site built from my Figma design: shop, product, cart, checkout and admin. React, Vite, Tailwind CSS, React Router and Framer Motion.
+
+<a href="https://github.com/monaserr/sev7en-studio"><img src="https://raw.githubusercontent.com/monaserr/sev7en-studio/main/mockup.png" width="600" alt="SEV7EN Studio mockup" /></a>
