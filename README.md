@@ -1,109 +1,145 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:FF6EC7&height=230&section=header&text=Mohamed%20Nasser&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computing%20and%20Bioinformatics%20Student%20%E2%80%A2%20Benha%20University&descAlignY=56&descSize=17" alt="Mohamed Nasser" />
-</p>
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · monaserr</sub></p>
+<h1>Mohamed Nasser</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Web Developer | Computing &amp; Bioinformatics Student</p>
+<p><strong>● Building and sharing work in public</strong></p>
+
+<p><a href="https://github.com/monaserr">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/189652749?u=563aad326b33d164c93ba76166276e8d515a8296&amp;v=4" width="180" alt="Mohamed Nasser GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · CSS · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>32 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>114 contributions · 32 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Web Developer | Computing &amp; Bioinformatics Student</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>32</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>114</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6EC7&center=true&vCenter=true&width=700&height=60&lines=Hello%2C+I%27m+Mohamed+Nasser!;Computing+%26+Bioinformatics+Student;Web+Development+Internship+Seeker;React+%E2%80%A2+Node.js+%E2%80%A2+MongoDB+%E2%80%A2+MySQL;Always+learning%2C+always+building" alt="Typing animation" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=monaserr"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=monaserr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=monaserr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mohamed Nasser GitHub proof metrics" />
+</picture></a>
 </p>
+
+
+<h2>Project map</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=monaserr&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=monaserr&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Mohamed Nasser's projects" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=monaserr&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=monaserr&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=monaserr&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=monaserr&mode=dark&v=2026-11-11" width="100%" alt="About Mohamed Nasser: Web Developer | Computing &amp; Bioinformatics Student" />
+</picture>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=monaserr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&repos=monaserr%2Frfouf%2Cmonaserr%2Fjs-problem-solving%2Cmonaserr%2Fassignment-5-games-arena%2Cmonaserr%2Felite-homes-bootstrap-exam-1&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=monaserr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&repos=monaserr%2Frfouf%2Cmonaserr%2Fjs-problem-solving%2Cmonaserr%2Fassignment-5-games-arena%2Cmonaserr%2Felite-homes-bootstrap-exam-1&v=recruiter-projects-1&mode=dark" width="100%" alt="Mohamed Nasser selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/monaserr/rfouf">rfouf</a></h3>
+<p>A selected public project.</p>
+<p><sub>HTML · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/monaserr/rfouf">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/monaserr/js-problem-solving">js-problem-solving</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/monaserr/assignment-5-games-arena">assignment-5-games-arena</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/monaserr/elite-homes-bootstrap-exam-1">elite-homes-bootstrap-exam-1</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+
+<h3>Up close</h3>
+
+<a href="https://github.com/monaserr/rfouf"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=monaserr&i=0&r=rfouf&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=monaserr&i=0&r=rfouf&mode=dark&v=2026-11-11" width="49%" alt="rfouf" /></picture></a> <a href="https://github.com/monaserr/js-problem-solving"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=monaserr&i=1&r=js-problem-solving&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=monaserr&i=1&r=js-problem-solving&mode=dark&v=2026-11-11" width="49%" alt="js-problem-solving" /></picture></a>
+<a href="https://github.com/monaserr/assignment-5-games-arena"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=monaserr&i=2&r=assignment-5-games-arena&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=monaserr&i=2&r=assignment-5-games-arena&mode=dark&v=2026-11-11" width="49%" alt="assignment-5-games-arena" /></picture></a> <a href="https://github.com/monaserr/elite-homes-bootstrap-exam-1"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=monaserr&i=3&r=elite-homes-bootstrap-exam-1&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=monaserr&i=3&r=elite-homes-bootstrap-exam-1&mode=dark&v=2026-11-11" width="49%" alt="elite-homes-bootstrap-exam-1" /></picture></a>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <a href="https://github.com/monaserr"><img src="https://img.shields.io/badge/GitHub-monaserr-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/mohamed-nasser-9588a533b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:monaserrrrrr@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=monaserr&label=Profile%20views&color=FF6EC7&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/monaserr?tab=followers"><img src="https://img.shields.io/github/followers/monaserr?label=Followers&style=for-the-badge&color=8E2DE2" alt="GitHub followers" /></a>
-  <img src="https://img.shields.io/github/stars/monaserr?style=for-the-badge&color=FF6EC7" alt="GitHub stars" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=monaserr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=monaserr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Mohamed Nasser technology stack" />
+</picture>
 </p>
 
----
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>46% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>17% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>15% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>12% of public code</sub></td>
+<td width="20%" align="center"><strong>PHP</strong><br /><sub>6% of public code</sub></td>
+</tr>
+</table>
 
-## About Me
-
-- Computing & Bioinformatics student at Benha University — GPA 3.74 / 4.0
-- Focused on web development: React on the front end, Node.js / Express APIs, MongoDB & MySQL
-- Interested in where computing meets biology — bioinformatics projects and data-driven ideas
-- Based in Benha, Egypt
-- Currently sharpening my full-stack skills and building real projects end to end
-- Looking for a web / front-end / back-end internship where I can contribute and keep learning
-
----
-
-## Tech Stack
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <strong>Front end & back end</strong><br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,js&theme=dark" alt="React, Node.js, Express, MongoDB, MySQL, JavaScript" />
-  <br/>
-  <strong>Languages & tools</strong><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,py,cpp,java,git,github&theme=dark" alt="HTML, CSS, Python, C++, Java, Git, GitHub" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=monaserr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=monaserr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189652749%3Fu%3D563aad326b33d164c93ba76166276e8d515a8296%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Mohamed Nasser contribution activity" />
+</picture>
 </p>
 
----
 
-## GitHub Analytics
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=monaserr&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=monaserr&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=monaserr&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="Mohamed Nasser GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monaserr&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-</p>
+<hr />
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=monaserr&theme=radical&hide_border=true" alt="GitHub streak" />
-</p>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/monaserr">GitHub</a></td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=monaserr&theme=radical" alt="Profile details" />
-</p>
-
-<p align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=monaserr&theme=radical" alt="Repos per language" />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=monaserr&theme=radical" alt="Most commit language" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=monaserr&theme=radical" alt="Productive time" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:FF6EC7&height=120&section=header" alt="Animated divider" />
-</p>
-
----
-
-## Featured Projects
-
-<p align="center">
-  <a href="https://github.com/monaserr/rfouf"><img src="https://github-readme-stats.vercel.app/api/pin/?username=monaserr&repo=rfouf&theme=radical&hide_border=true" alt="Rfouf" /></a>
-  <a href="https://github.com/monaserr/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=monaserr&repo=portfolio&theme=radical&hide_border=true" alt="Portfolio" /></a>
-</p>
-
-| Project | Description | Tech |
-| --- | --- | --- |
-| Rfouf | MERN e-commerce platform with cart, orders & admin dashboard | React, MongoDB, Express, Node.js |
-| GenByte | Genomic data analysis platform | Python, Bioinformatics |
-| Pac-Man | Classic arcade game | JavaScript, HTML5 Canvas |
-| Phishing Detector | ML-based phishing URL detection | Python, Machine Learning |
-| E-commerce Website | Full-featured online store | HTML, CSS, JavaScript |
-| Sharaf | Web application | JavaScript |
-
----
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-nasser-9588a533b"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Nasser-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:monaserrrrrr@gmail.com"><img src="https://img.shields.io/badge/Email-monaserrrrrr@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/monaserr"><img src="https://img.shields.io/badge/GitHub-%40monaserr-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6EC7,100:8E2DE2&height=140&section=footer" alt="Footer" />
-</p>
-
----
-
-## Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/monaserr/monaserr/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</p>
+<p align="center"><sub>Mohamed Nasser · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=monaserr">GitSkins</a></sub></p>
