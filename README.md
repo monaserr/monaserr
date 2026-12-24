@@ -211,3 +211,9 @@ NestJS, TypeScript, Prisma and SQLite commerce API with JWT roles, cart, transac
 FastAPI, SQLAlchemy and SQLite podcast API with JWT roles, episodes, submissions review, favourites and queue. 40 tests passing.
 
 <a href="https://github.com/monaserr/campusup-podcast-api"><img src="https://raw.githubusercontent.com/monaserr/campusup-podcast-api/main/mockup.png" width="600" alt="CampusUp Podcast API Swagger mockup" /></a>
+
+### [Learning Platform API — learning-platform-api](https://github.com/monaserr/learning-platform-api)
+
+Express, TypeScript and SQLite learning platform API with JWT roles, courses, enrollments, per-lesson progress and Swagger. 28/28 tests passing.
+
+<a href="https://github.com/monaserr/learning-platform-api"><img src="https://raw.githubusercontent.com/monaserr/learning-platform-api/main/mockup.png" width="600" alt="Learning Platform API Swagger mockup" /></a>
