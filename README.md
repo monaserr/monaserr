@@ -1,54 +1,80 @@
-# Hi, I'm Mohamed Nasser 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:667eea,100:764ba2&amp;height=200&amp;section=header&amp;text=Mohamed%20Nasser&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Computing%20and%20Bioinformatics%20Student&amp;descAlignY=58&amp;descSize=16" alt="Mohamed Nasser" />
+</p>
 
-🎓 Computing & Bioinformatics student at Benha University (GPA: 3.74/4.0)  
-💻 Interested in web development internships — front-end, back-end, and full-stack  
-📍 Cairo, Egypt
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Hello%2C+I%27m+Mohamed+Nasser;Computing+%26+Bioinformatics+Student;Web+Development+Internship+Seeker;Always+learning%2C+always+building" alt="Typing animation" />
+</p>
 
----
-
-## 💡 About Me
-
-I'm a computing and bioinformatics student who enjoys building web applications and learning how software works end to end — from the interface users see to the APIs and databases behind it.
-
-I'm currently looking for a web / front-end / back-end internship where I can keep learning, contribute to a real team, and get better at building clean, useful products. My strongest skills are **React, Node.js, Express, MongoDB, MySQL, JavaScript, Python, C++, and Java**, and I'm continuing to grow through coursework and personal projects.
-
----
-
-## 🛠️ Tech Stack
-
-### Strongest skills
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
-### Also familiar with
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+<p align="center">
+  <a href="https://github.com/monaserr"><img src="https://img.shields.io/badge/GitHub-monaserr-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-nasser-9588a533b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:monaserrrrrr@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=monaserr&amp;label=Profile%20views&amp;color=667eea&amp;style=for-the-badge" alt="Profile views" />
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## About Me
 
-### 🛒 Rfouf — E-commerce platform
-A full-stack e-commerce project built with the MERN stack, including authentication, product/order handling, and an admin side.  
-→ [github.com/monaserr/rfouf](https://github.com/monaserr/rfouf)
-
-### 🧬 GenByte Hub — Bioinformatics platform
-A bioinformatics-focused project combining web development with biological data processing. Built as part of my studies and project work in computing & bioinformatics.
-
-### 🎮 Pac-Man — OpenGL team game
-A Pac-Man-style game built with OpenGL as a team project, covering game logic, rendering, and collaboration on a shared codebase.
-
-### 🔐 Phishing website classification (ML)
-A machine-learning project classifying phishing websites — exploring how features of a URL/page can be used to detect malicious sites.
-
-### 💼 Portfolio & recent web work
-Recent portfolio and e-commerce web development work, including responsive front-end builds. This profile README is part of tidying up how I present that work.
-→ [github.com/monaserr/portfolio](https://github.com/monaserr/portfolio)
+- Computing & Bioinformatics student at Benha University — GPA 3.74 / 4.0
+- Focused on web development: React on the front end, Node.js / Express APIs, MongoDB & MySQL
+- Interested in where computing meets biology — bioinformatics projects and data-driven ideas
+- Based in Cairo, Egypt
+- Currently sharpening my full-stack skills and building real projects end to end
+- Looking for a web / front-end / back-end internship where I can contribute and keep learning
 
 ---
 
-## 📫 Contact Me
+## Tech Stack
 
-- 📧 Email: [monaserrrrrr@gmail.com](mailto:monaserrrrrr@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/mohamed-nasser-9588a533b](https://www.linkedin.com/in/mohamed-nasser-9588a533b)
-- 🐙 GitHub: [github.com/monaserr](https://github.com/monaserr)
+<p align="center">
+  <strong>Front end & back end</strong><br />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,js&amp;theme=dark" alt="React, Node.js, Express, MongoDB, MySQL, JavaScript" />
+  <br />
+  <strong>Languages & tools</strong><br />
+  <img src="https://skillicons.dev/icons?i=html,css,py,cpp,java,git,github&amp;theme=dark" alt="HTML, CSS, Python, C++, Java, Git, GitHub" />
+</p>
 
-⭐ Always learning, always building — and open to internship opportunities.
+---
+
+## GitHub Analytics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=monaserr&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Mohamed Nasser's GitHub stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monaserr&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=monaserr&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+## Featured Projects
+
+| Project | What it is | Stack | Link |
+| --- | --- | --- | --- |
+| Rfouf | Full-stack e-commerce platform with authentication, product/order handling, and an admin side | MERN (MongoDB, Express, React, Node.js) | [github.com/monaserr/rfouf](https://github.com/monaserr/rfouf) |
+| Portfolio | Personal portfolio presenting my projects and web development work | Web (front end) | [github.com/monaserr/portfolio](https://github.com/monaserr/portfolio) |
+| GenByte Hub | Bioinformatics-focused platform combining web development with biological data processing | Web + bioinformatics | Private repo |
+| Pac-Man (OpenGL) | Pac-Man-style game built with OpenGL as a team project — game logic, rendering, and collaboration | C++ / OpenGL | Private repo |
+| Phishing Classifier | Machine-learning project classifying phishing websites from URL/page features | Python / ML | Private repo |
+| E-commerce stores | E-commerce storefront work built for clients | Web development | Private work |
+| Mohamed Sharaf site | Website built for Mohamed Sharaf | Web development | Private work |
+
+---
+
+## Let's Connect
+
+<p align="center">
+  <a href="mailto:monaserrrrrr@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email%20me-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-nasser-9588a533b"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Nasser-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/monaserr"><img src="https://img.shields.io/badge/GitHub-@monaserr-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center"><em>Always learning, always building — and open to internship opportunities.</em></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:667eea,100:764ba2&amp;height=120&amp;section=footer&amp;fontSize=20&amp;fontColor=ffffff" alt="Footer wave" />
+</p>
