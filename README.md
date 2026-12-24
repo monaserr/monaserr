@@ -197,3 +197,17 @@ University podcast platform built from my Figma design: explore, episode player,
 Tonal e-commerce brand site built from my Figma design: shop, product, cart, checkout and admin. React, Vite, Tailwind CSS, React Router and Framer Motion.
 
 <a href="https://github.com/monaserr/sev7en-studio"><img src="https://raw.githubusercontent.com/monaserr/sev7en-studio/main/mockup.png" width="600" alt="SEV7EN Studio mockup" /></a>
+
+## Backend projects
+
+### [SEV7EN Commerce API — sev7en-commerce-api](https://github.com/monaserr/sev7en-commerce-api)
+
+NestJS, TypeScript, Prisma and SQLite commerce API with JWT roles, cart, transactional checkout and Swagger. 15/15 tests passing.
+
+<a href="https://github.com/monaserr/sev7en-commerce-api"><img src="https://raw.githubusercontent.com/monaserr/sev7en-commerce-api/main/mockup.png" width="600" alt="SEV7EN Commerce API Swagger mockup" /></a>
+
+### [CampusUp Podcast API — campusup-podcast-api](https://github.com/monaserr/campusup-podcast-api)
+
+FastAPI, SQLAlchemy and SQLite podcast API with JWT roles, episodes, submissions review, favourites and queue. 40 tests passing.
+
+<a href="https://github.com/monaserr/campusup-podcast-api"><img src="https://raw.githubusercontent.com/monaserr/campusup-podcast-api/main/mockup.png" width="600" alt="CampusUp Podcast API Swagger mockup" /></a>
