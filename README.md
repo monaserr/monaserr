@@ -99,3 +99,11 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6EC7,100:8E2DE2&height=140&section=footer" alt="Footer" />
 </p>
+
+---
+
+## Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/monaserr/monaserr/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+</p>
