@@ -143,3 +143,43 @@
 </table>
 
 <p align="center"><sub>Mohamed Nasser · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=monaserr">GitSkins</a></sub></p>
+
+## Reference-inspired practice projects
+
+Practice / redesign-study projects with fictional brands — not client work. Each project credits the reference that inspired it.
+
+### [POPFIZZ® — playful-studio-landing](https://github.com/monaserr/playful-studio-landing)
+
+Playful creative-studio landing page with marquee, filters and springy CSS/JS animation. Inspired by Blabb Studio.
+
+<a href="https://github.com/monaserr/playful-studio-landing"><img src="https://raw.githubusercontent.com/monaserr/playful-studio-landing/main/mockup.png" width="600" alt="POPFIZZ playful studio landing mockup" /></a>
+
+### [Mohamed Nasser — designer-portfolio-motion](https://github.com/monaserr/designer-portfolio-motion)
+
+Typography-led designer portfolio with motion. Inspired by Matt Chansky.
+
+<a href="https://github.com/monaserr/designer-portfolio-motion"><img src="https://raw.githubusercontent.com/monaserr/designer-portfolio-motion/main/mockup.png" width="600" alt="Designer portfolio motion mockup" /></a>
+
+### [Harlow & Verse — pr-agency-website](https://github.com/monaserr/pr-agency-website)
+
+PR agency website with logo marquee, tabs and counters. Inspired by Pomp & Circumstance PR.
+
+<a href="https://github.com/monaserr/pr-agency-website"><img src="https://raw.githubusercontent.com/monaserr/pr-agency-website/main/mockup.png" width="600" alt="Harlow and Verse PR agency mockup" /></a>
+
+### [KOVA® — motion-typography-showcase](https://github.com/monaserr/motion-typography-showcase)
+
+Motion & typography studio showcase. Inspired by Rove Beyond.
+
+<a href="https://github.com/monaserr/motion-typography-showcase"><img src="https://raw.githubusercontent.com/monaserr/motion-typography-showcase/main/mockup.png" width="600" alt="KOVA motion typography mockup" /></a>
+
+### [Atelier Nour — architecture-studio-website](https://github.com/monaserr/architecture-studio-website)
+
+Architecture studio website with SVG artwork, filter and lightbox. Inspired by BBF.
+
+<a href="https://github.com/monaserr/architecture-studio-website"><img src="https://raw.githubusercontent.com/monaserr/architecture-studio-website/main/mockup.png" width="600" alt="Atelier Nour architecture studio mockup" /></a>
+
+### [Vela AI — ai-saas-launch-page](https://github.com/monaserr/ai-saas-launch-page)
+
+AI SaaS launch/waitlist page with phone hero and pricing toggle. Inspired by Autopilot launch.
+
+<a href="https://github.com/monaserr/ai-saas-launch-page"><img src="https://raw.githubusercontent.com/monaserr/ai-saas-launch-page/main/mockup.png" width="600" alt="Vela AI SaaS launch mockup" /></a>
