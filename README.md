@@ -5,8 +5,8 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · monaserr</sub></p>
 <h1>Mohamed Nasser</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Web Developer | Computing &amp; Bioinformatics Student</p>
+<h2>Software Engineer</h2>
+<p>Software Engineer | Computing &amp; Bioinformatics Student</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
 <p><a href="https://github.com/monaserr">GitHub</a></p>
@@ -22,13 +22,13 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · CSS · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer · HTML · CSS · JavaScript</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>32 repositories · 1 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>114 contributions · 32 active days</p></td>
 </tr>
 </table>
 
-<p><sub>Web Developer | Computing &amp; Bioinformatics Student</sub></p>
+<p><sub>Software Engineer | Computing &amp; Bioinformatics Student</sub></p>
 
 <h2>Proof at a glance</h2>
 
@@ -63,7 +63,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=monaserr&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=monaserr&mode=dark&v=2026-11-11" width="100%" alt="About Mohamed Nasser: Web Developer | Computing &amp; Bioinformatics Student" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=monaserr&mode=dark&v=2026-11-11" width="100%" alt="About Mohamed Nasser: Software Engineer | Computing &amp; Bioinformatics Student" />
 </picture>
 
 <h2>Selected work</h2>
