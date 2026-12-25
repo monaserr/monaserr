@@ -217,3 +217,14 @@ FastAPI, SQLAlchemy and SQLite podcast API with JWT roles, episodes, submissions
 Express, TypeScript and SQLite learning platform API with JWT roles, courses, enrollments, per-lesson progress and Swagger. 28/28 tests passing.
 
 <a href="https://github.com/monaserr/learning-platform-api"><img src="https://raw.githubusercontent.com/monaserr/learning-platform-api/main/mockup.png" width="600" alt="Learning Platform API Swagger mockup" /></a>
+
+## More React projects — live
+
+- [Rfouf رفوف](https://monaserr.github.io/rfouf-react/) — Arabic RTL bookstore · [code](https://github.com/monaserr/rfouf-react)
+- [GenByte Hub](https://monaserr.github.io/genbyte-hub/) — student LMS, GPA calculator · [code](https://github.com/monaserr/genbyte-hub)
+- [VELDT](https://monaserr.github.io/veldt-store/) — dark streetwear store · [code](https://github.com/monaserr/veldt-store)
+- [VELMARA](https://monaserr.github.io/velmara-store/) — fashion store · [code](https://github.com/monaserr/velmara-store)
+- [BAYTNA بيتنا](https://monaserr.github.io/baytna-store/) — Arabic RTL home-goods store · [code](https://github.com/monaserr/baytna-store)
+- [Mohamed Sharaf Designs](https://monaserr.github.io/mohamed-sharaf-designs/) — design studio site · [code](https://github.com/monaserr/mohamed-sharaf-designs)
+- [Pac-Man](https://monaserr.github.io/pac-man-web/) — playable web game, 4 ghost AIs · [code](https://github.com/monaserr/pac-man-web)
+- [Phishing Classifier](https://monaserr.github.io/phishing-classifier-web/) — URL checker + real SVM results · [code](https://github.com/monaserr/phishing-classifier-web)
